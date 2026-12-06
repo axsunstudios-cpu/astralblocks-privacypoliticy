@@ -1,1 +1,1 @@
-# astralblocks-privacypoliticy
+# astralblocks-privacy
